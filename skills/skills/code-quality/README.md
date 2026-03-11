@@ -1,0 +1,87 @@
+# Code Quality
+
+Calidad de codigo: review, debugging, testing, refactoring, performance, git workflows, migraciones.
+
+## Skills (80)
+
+- `address-github-comments`
+- `application-performance-performance-optimization`
+- `bats-testing-patterns`
+- `clean-code`
+- `code-documentation-code-explain`
+- `code-documentation-doc-generate`
+- `code-refactoring-context-restore`
+- `code-refactoring-refactor-clean`
+- `code-refactoring-tech-debt`
+- `code-review-ai-ai-review`
+- `code-review-checklist`
+- `code-review-excellence`
+- `code-reviewer`
+- `codebase-cleanup-deps-audit`
+- `codebase-cleanup-refactor-clean`
+- `codebase-cleanup-tech-debt`
+- `codex-review`
+- `commit`
+- `comprehensive-review-full-review`
+- `comprehensive-review-pr-enhance`
+- `create-pr`
+- `debugger`
+- `debugging-strategies`
+- `debugging-toolkit-smart-debug`
+- `dependency-management-deps-audit`
+- `dependency-upgrade`
+- `dx-optimizer`
+- `e2e-testing`
+- `e2e-testing-patterns`
+- `editor`
+- `error-debugging-error-analysis`
+- `error-debugging-error-trace`
+- `error-debugging-multi-agent-review`
+- `error-detective`
+- `error-diagnostics-error-analysis`
+- `error-diagnostics-error-trace`
+- `error-diagnostics-smart-debug`
+- `find-bugs`
+- `finishing-a-development-branch`
+- `fix-review`
+- `framework-migration-code-migrate`
+- `framework-migration-deps-upgrade`
+- `framework-migration-legacy-modernize`
+- `fullstack-developer`
+- `git-advanced-workflows`
+- `git-pr-workflows-git-workflow`
+- `git-pr-workflows-onboard`
+- `git-pr-workflows-pr-enhance`
+- `git-pushing`
+- `github-issue-creator`
+- `iterate-pr`
+- `javascript-testing-patterns`
+- `legacy-modernizer`
+- `lint-and-validate`
+- `performance-engineer`
+- `performance-profiling`
+- `performance-testing-review-ai-review`
+- `performance-testing-review-multi-agent-review`
+- `playwright-skill`
+- `pypict-skill`
+- `python-testing-patterns`
+- `receiving-code-review`
+- `requesting-code-review`
+- `screen-reader-testing`
+- `systematic-debugging`
+- `tdd-orchestrator`
+- `tdd-workflow`
+- `tdd-workflows-tdd-cycle`
+- `tdd-workflows-tdd-green`
+- `tdd-workflows-tdd-red`
+- `tdd-workflows-tdd-refactor`
+- `test-automator`
+- `test-driven-development`
+- `test-fixing`
+- `testing-patterns`
+- `testing-qa`
+- `unit-testing-test-generate`
+- `using-git-worktrees`
+- `verification-before-completion`
+- `vibe-code-auditor`
+

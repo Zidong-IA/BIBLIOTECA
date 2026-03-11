@@ -1,0 +1,72 @@
+# AI & Machine Learning
+
+IA y ML: LLMs, RAG, embeddings, LangChain, data science, MLOps, voice AI, vision.
+
+## Skills (65)
+
+- `academic-researcher`
+- `ai-engineer`
+- `ai-ml`
+- `ai-product`
+- `ai-wrapper-product`
+- `airflow-dag-patterns`
+- `audio-transcriber`
+- `backtesting-frameworks`
+- `claude-d3js-skill`
+- `claude-scientific-skills`
+- `computer-vision-expert`
+- `crypto-bd-agent`
+- `data-analyst`
+- `data-engineer`
+- `data-engineering-data-driven-feature`
+- `data-engineering-data-pipeline`
+- `data-quality-frameworks`
+- `data-scientist`
+- `dbt-transformation-patterns`
+- `deep-research`
+- `embedding-strategies`
+- `evaluation`
+- `exa-search`
+- `fal-audio`
+- `fal-generate`
+- `fal-image-edit`
+- `fal-platform`
+- `fal-upscale`
+- `fal-workflow`
+- `gemini-api-dev`
+- `hugging-face-cli`
+- `hugging-face-jobs`
+- `hybrid-search-implementation`
+- `imagen`
+- `langchain-architecture`
+- `langfuse`
+- `llm-app-patterns`
+- `llm-application-dev-ai-assistant`
+- `llm-application-dev-langchain-agent`
+- `llm-application-dev-prompt-optimize`
+- `llm-evaluation`
+- `machine-learning-ops-ml-pipeline`
+- `ml-engineer`
+- `ml-pipeline-workflow`
+- `mlops-engineer`
+- `notebooklm`
+- `prompt-caching`
+- `prompt-engineer`
+- `prompt-engineering`
+- `prompt-engineering-patterns`
+- `prompt-library`
+- `quant-analyst`
+- `rag-engineer`
+- `rag-implementation`
+- `research-engineer`
+- `search-specialist`
+- `similarity-search-patterns`
+- `spark-optimization`
+- `tavily-web`
+- `vector-database-engineer`
+- `vector-index-tuning`
+- `visualization-expert`
+- `voice-agents`
+- `voice-ai-development`
+- `voice-ai-engine-development`
+

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth status)",
+      "Bash(rm -rf \"c:/Users/Artel/Downloads/BIBLIOTECA/skills/node_modules\" \"c:/Users/Artel/Downloads/BIBLIOTECA/skills/skills/web-frontend/ui-ux-pro-max/scripts/__pycache__\")",
+      "Bash(rm -f \"c:/Users/Artel/Downloads/BIBLIOTECA/skills/package-lock.json\" \"c:/Users/Artel/Downloads/BIBLIOTECA/skills/data/package-lock.json\")"
+    ]
+  }
+}

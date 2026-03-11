@@ -1,0 +1,78 @@
+# Web Frontend
+
+Desarrollo frontend: React, Angular, Next.js, Tailwind, UI/UX, 3D web, presentaciones HTML, web quality.
+
+## Skills (71)
+
+- `3d-web-experience`
+- `accessibility`
+- `algorithmic-art`
+- `angular`
+- `angular-best-practices`
+- `angular-migration`
+- `angular-state-management`
+- `angular-ui-patterns`
+- `best-practices`
+- `canvas-design`
+- `convex`
+- `core-components`
+- `core-web-vitals`
+- `fp-ts-errors`
+- `fp-ts-pragmatic`
+- `fp-ts-react`
+- `frontend-design`
+- `frontend-dev-guidelines`
+- `frontend-developer`
+- `frontend-slides`
+- `frontend-ui-dark-ts`
+- `graphql`
+- `hig-components-content`
+- `hig-components-controls`
+- `hig-components-dialogs`
+- `hig-components-layout`
+- `hig-components-menus`
+- `hig-components-search`
+- `hig-components-status`
+- `hig-components-system`
+- `hig-foundations`
+- `hig-inputs`
+- `hig-patterns`
+- `hig-platforms`
+- `hig-project-context`
+- `hig-technologies`
+- `i18n-localization`
+- `interactive-portfolio`
+- `mermaid-expert`
+- `multi-platform-apps-multi-platform`
+- `nextjs-app-router-patterns`
+- `nextjs-best-practices`
+- `nextjs-supabase-auth`
+- `performance`
+- `radix-ui-design-system`
+- `react-best-practices`
+- `react-flow-architect`
+- `react-flow-node-ts`
+- `react-modernization`
+- `react-nextjs-development`
+- `react-patterns`
+- `react-state-management`
+- `react-ui-patterns`
+- `remotion-best-practices`
+- `scroll-experience`
+- `seo`
+- `stitch-ui-design`
+- `tailwind-design-system`
+- `tailwind-patterns`
+- `theme-factory`
+- `threejs-skills`
+- `ui-skills`
+- `ui-ux-designer`
+- `ui-ux-pro-max`
+- `ui-visual-validator`
+- `ux-designer`
+- `web-artifacts-builder`
+- `web-design-guidelines`
+- `web-performance-optimization`
+- `web-quality-audit`
+- `zustand-store-ts`
+
