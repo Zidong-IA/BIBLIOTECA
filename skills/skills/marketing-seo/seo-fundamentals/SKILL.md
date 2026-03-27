@@ -1,175 +1,109 @@
 ---
 name: seo-fundamentals
-description: Core principles of SEO including E-E-A-T, Core Web Vitals, technical foundations, content quality, and how modern search engines evaluate pages.
+description: "Audits websites for SEO issues, recommends E-E-A-T improvements, evaluates Core Web Vitals, and implements technical SEO best practices. Use when the user asks to improve search rankings, run an SEO audit, optimize for Google, increase organic traffic, or review website visibility."
 risk: unknown
 source: community
 date_added: '2026-02-27'
 ---
 
----
-
 # SEO Fundamentals
 
-> **Foundational principles for sustainable search visibility.**
-> This skill explains _how search engines evaluate quality_, not tactical shortcuts.
-
----
-
-## 1. E-E-A-T (Quality Evaluation Framework)
-
-E-E-A-T is **not a direct ranking factor**.
-It is a framework used by search engines to **evaluate content quality**, especially for sensitive or high-impact topics.
-
-| Dimension             | What It Represents                 | Common Signals                                      |
-| --------------------- | ---------------------------------- | --------------------------------------------------- |
-| **Experience**        | First-hand, real-world involvement | Original examples, lived experience, demonstrations |
-| **Expertise**         | Subject-matter competence          | Credentials, depth, accuracy                        |
-| **Authoritativeness** | Recognition by others              | Mentions, citations, links                          |
-| **Trustworthiness**   | Reliability and safety             | HTTPS, transparency, accuracy                       |
-
-> Pages competing in the same space are often differentiated by **trust and experience**, not keywords.
-
----
-
-## 2. Core Web Vitals (Page Experience Signals)
-
-Core Web Vitals measure **how users experience a page**, not whether it deserves to rank.
-
-| Metric  | Target  | What It Reflects    |
-| ------- | ------- | ------------------- |
-| **LCP** | < 2.5s  | Loading performance |
-| **INP** | < 200ms | Interactivity       |
-| **CLS** | < 0.1   | Visual stability    |
-
-**Important context:**
-
-- CWV rarely override poor content
-- They matter most when content quality is comparable
-- Failing CWV can _hold back_ otherwise good pages
-
----
-
-## 3. Technical SEO Principles
-
-Technical SEO ensures pages are **accessible, understandable, and stable**.
-
-### Crawl & Index Control
-
-| Element           | Purpose                |
-| ----------------- | ---------------------- |
-| XML sitemaps      | Help discovery         |
-| robots.txt        | Control crawl access   |
-| Canonical tags    | Consolidate duplicates |
-| HTTP status codes | Communicate page state |
-| HTTPS             | Security and trust     |
-
-### Performance & Accessibility
-
-| Factor                 | Why It Matters                |
-| ---------------------- | ----------------------------- |
-| Page speed             | User satisfaction             |
-| Mobile-friendly design | Mobile-first indexing         |
-| Clean URLs             | Crawl clarity                 |
-| Semantic HTML          | Accessibility & understanding |
-
----
-
-## 4. Content SEO Principles
-
-### Page-Level Elements
-
-| Element          | Principle                    |
-| ---------------- | ---------------------------- |
-| Title tag        | Clear topic + intent         |
-| Meta description | Click relevance, not ranking |
-| H1               | Page’s primary subject       |
-| Headings         | Logical structure            |
-| Alt text         | Accessibility and context    |
-
-### Content Quality Signals
-
-| Dimension   | What Search Engines Look For |
-| ----------- | ---------------------------- |
-| Depth       | Fully answers the query      |
-| Originality | Adds unique value            |
-| Accuracy    | Factually correct            |
-| Clarity     | Easy to understand           |
-| Usefulness  | Satisfies intent             |
-
----
-
-## 5. Structured Data (Schema)
-
-Structured data helps search engines **understand meaning**, not boost rankings directly.
-
-| Type           | Purpose                |
-| -------------- | ---------------------- |
-| Article        | Content classification |
-| Organization   | Entity identity        |
-| Person         | Author information     |
-| FAQPage        | Q&A clarity            |
-| Product        | Commerce details       |
-| Review         | Ratings context        |
-| BreadcrumbList | Site structure         |
-
-> Schema enables eligibility for rich results but does not guarantee them.
-
----
-
-## 6. AI-Assisted Content Principles
-
-Search engines evaluate **output quality**, not authorship method.
-
-### Effective Use
-
-- AI as a drafting or research assistant
-- Human review for accuracy and clarity
-- Original insights and synthesis
-- Clear accountability
-
-### Risky Use
-
-- Publishing unedited AI output
-- Factual errors or hallucinations
-- Thin or duplicated content
-- Keyword-driven text with no value
-
----
-
-## 7. Relative Importance of SEO Factors
-
-There is **no fixed ranking factor order**.
-However, when competing pages are similar, importance tends to follow this pattern:
-
-| Relative Weight | Factor                      |
-| --------------- | --------------------------- |
-| Highest         | Content relevance & quality |
-| High            | Authority & trust signals   |
-| Medium          | Page experience (CWV, UX)   |
-| Medium          | Mobile optimization         |
-| Baseline        | Technical accessibility     |
-
-> Technical SEO enables ranking; content quality earns it.
-
----
-
-## 8. Measurement & Evaluation
-
-SEO fundamentals should be validated using **multiple signals**, not single metrics.
-
-| Area        | What to Observe            |
-| ----------- | -------------------------- |
-| Visibility  | Indexed pages, impressions |
-| Engagement  | Click-through, dwell time  |
-| Performance | CWV field data             |
-| Coverage    | Indexing status            |
-| Authority   | Mentions and links         |
-
----
-
-> **Key Principle:**
-> Sustainable SEO is built on _useful content_, _technical clarity_, and _trust over time_.
-> There are no permanent shortcuts.
+Analyzes and improves search engine optimization across technical, content, and authority dimensions. Provides actionable audits rather than conceptual overviews.
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+
+Use when the user asks to:
+- Audit a website or page for SEO issues
+- Improve Google rankings or search visibility
+- Optimize Core Web Vitals (LCP, INP, CLS)
+- Review E-E-A-T signals on content
+- Implement structured data or schema markup
+- Fix technical SEO problems (crawlability, indexing, canonicalization)
+
+## SEO Audit Workflow
+
+1. **Technical audit** — Check crawlability, indexing, HTTPS, mobile-friendliness, and page speed
+2. **Content audit** — Evaluate title tags, meta descriptions, headings, content quality, and E-E-A-T signals
+3. **Structured data review** — Validate schema markup and rich result eligibility
+4. **Core Web Vitals check** — Assess LCP (< 2.5s), INP (< 200ms), CLS (< 0.1)
+5. **Recommendations** — Prioritize fixes by impact: content relevance > authority > page experience > technical baseline
+
+## Technical SEO Checklist
+
+```markdown
+- [ ] XML sitemap exists and is submitted to Search Console
+- [ ] robots.txt allows crawling of important pages
+- [ ] Canonical tags set correctly on all pages
+- [ ] HTTPS enabled site-wide with no mixed content
+- [ ] Mobile-friendly responsive design
+- [ ] Clean URL structure (no query parameter duplication)
+- [ ] 404 pages return proper status codes
+- [ ] Redirect chains resolved (max 1 hop)
+- [ ] Semantic HTML with proper heading hierarchy
+```
+
+## Content Quality Signals
+
+| Dimension | What to Check |
+|-----------|---------------|
+| **Relevance** | Does the page fully answer the target query? |
+| **E-E-A-T** | Author credentials, first-hand experience, citations |
+| **Depth** | Comprehensive coverage vs. thin content |
+| **Originality** | Unique insights, not just rewritten existing content |
+| **Freshness** | Last updated date, accuracy of information |
+
+## Schema Markup Examples
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Page Title",
+  "author": {
+    "@type": "Person",
+    "name": "Author Name",
+    "url": "https://example.com/author"
+  },
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-03-01"
+}
+```
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "What is E-E-A-T?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Experience, Expertise, Authoritativeness, and Trustworthiness — a quality evaluation framework."
+    }
+  }]
+}
+```
+
+## Core Web Vitals Targets
+
+| Metric | Good | Needs Improvement | Poor |
+|--------|------|-------------------|------|
+| **LCP** | < 2.5s | 2.5s – 4.0s | > 4.0s |
+| **INP** | < 200ms | 200ms – 500ms | > 500ms |
+| **CLS** | < 0.1 | 0.1 – 0.25 | > 0.25 |
+
+**Common fixes:**
+- LCP: Optimize largest image (compress, use WebP, add `fetchpriority="high"`)
+- INP: Reduce JavaScript execution time, break long tasks
+- CLS: Set explicit `width`/`height` on images, avoid layout shifts from dynamic content
+
+## Factor Priority (When Competing Pages Are Similar)
+
+| Priority | Factor |
+|----------|--------|
+| Highest | Content relevance and quality |
+| High | Authority and trust signals |
+| Medium | Page experience (CWV, mobile UX) |
+| Baseline | Technical accessibility (crawl, index) |
+
+> Technical SEO enables ranking; content quality earns it.
